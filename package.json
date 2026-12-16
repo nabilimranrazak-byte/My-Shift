@@ -1,0 +1,1 @@
+{"name":"my-shift","private":true,"scripts":{"build":"node build.cjs","test":"node build.cjs && node test/verify.cjs && node test/verify-sync.cjs"}}
